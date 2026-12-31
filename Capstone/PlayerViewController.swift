@@ -37,6 +37,7 @@ class PlayerViewController: UIViewController, updatePlayPauseLabel, SPTAudioStre
         SpotifyController.player?.delegate = self
         SpotifyController.player?.playbackDelegate = self
         SongController.sharedController.setupSpotifyPlayer(SpotifyController.session!) { (success, player) in
+           SongController.sharedController.startSpotifySongs(<#T##songs: [Song]?##[Song]?#>, completion: <#T##(success: Bool, queuedSongs: [NSURL]?) -> Void#>)
             SongController.sharedController.startSpotifySongs({ (success, queuedSongs) in
                 if let player = player, songURLs = queuedSongs {
                     self.player = player

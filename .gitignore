@@ -1,0 +1,6 @@
+# Files macOS and Xcode make for themselves
+.DS_Store
+xcuserdata/
+
+# Downloaded libraries
+*.framework/

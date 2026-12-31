@@ -1,0 +1,348 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C328BF161CA1E5EA0084B2E6 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = C328BF151CA1E5EA0084B2E6 /* main.m */; };
+		C328BF191CA1E5EA0084B2E6 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = C328BF181CA1E5EA0084B2E6 /* AppDelegate.m */; };
+		C328BF1C1CA1E5EA0084B2E6 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C328BF1B1CA1E5EA0084B2E6 /* ViewController.m */; };
+		C328BF1F1CA1E5EA0084B2E6 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C328BF1D1CA1E5EA0084B2E6 /* Main.storyboard */; };
+		C328BF221CA1E5EA0084B2E6 /* PrototypeKeyFeatureObjC.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C328BF201CA1E5EA0084B2E6 /* PrototypeKeyFeatureObjC.xcdatamodeld */; };
+		C328BF241CA1E5EA0084B2E6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C328BF231CA1E5EA0084B2E6 /* Assets.xcassets */; };
+		C328BF271CA1E5EA0084B2E6 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C328BF251CA1E5EA0084B2E6 /* LaunchScreen.storyboard */; };
+		C328BF321CA1ECBE0084B2E6 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C328BF311CA1ECBE0084B2E6 /* AVFoundation.framework */; };
+		C328BF341CA1ECF00084B2E6 /* Spotify.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C328BF331CA1ECF00084B2E6 /* Spotify.framework */; };
+		C328BF361CA1ED1C0084B2E6 /* SystemConfiguration.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C328BF351CA1ED1C0084B2E6 /* SystemConfiguration.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		C328BF111CA1E5EA0084B2E6 /* PrototypeKeyFeatureObjC.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PrototypeKeyFeatureObjC.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C328BF151CA1E5EA0084B2E6 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		C328BF171CA1E5EA0084B2E6 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		C328BF181CA1E5EA0084B2E6 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		C328BF1A1CA1E5EA0084B2E6 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		C328BF1B1CA1E5EA0084B2E6 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		C328BF1E1CA1E5EA0084B2E6 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		C328BF211CA1E5EA0084B2E6 /* PrototypeKeyFeatureObjC.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = PrototypeKeyFeatureObjC.xcdatamodel; sourceTree = "<group>"; };
+		C328BF231CA1E5EA0084B2E6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C328BF261CA1E5EA0084B2E6 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C328BF281CA1E5EA0084B2E6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C328BF311CA1ECBE0084B2E6 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		C328BF331CA1ECF00084B2E6 /* Spotify.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = Spotify.framework; sourceTree = "<group>"; };
+		C328BF351CA1ED1C0084B2E6 /* SystemConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemConfiguration.framework; path = System/Library/Frameworks/SystemConfiguration.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C328BF0E1CA1E5EA0084B2E6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C328BF361CA1ED1C0084B2E6 /* SystemConfiguration.framework in Frameworks */,
+				C328BF321CA1ECBE0084B2E6 /* AVFoundation.framework in Frameworks */,
+				C328BF341CA1ECF00084B2E6 /* Spotify.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C328BF081CA1E5EA0084B2E6 = {
+			isa = PBXGroup;
+			children = (
+				C328BF351CA1ED1C0084B2E6 /* SystemConfiguration.framework */,
+				C328BF331CA1ECF00084B2E6 /* Spotify.framework */,
+				C328BF311CA1ECBE0084B2E6 /* AVFoundation.framework */,
+				C328BF131CA1E5EA0084B2E6 /* PrototypeKeyFeatureObjC */,
+				C328BF121CA1E5EA0084B2E6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C328BF121CA1E5EA0084B2E6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C328BF111CA1E5EA0084B2E6 /* PrototypeKeyFeatureObjC.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C328BF131CA1E5EA0084B2E6 /* PrototypeKeyFeatureObjC */ = {
+			isa = PBXGroup;
+			children = (
+				C328BF171CA1E5EA0084B2E6 /* AppDelegate.h */,
+				C328BF181CA1E5EA0084B2E6 /* AppDelegate.m */,
+				C328BF1A1CA1E5EA0084B2E6 /* ViewController.h */,
+				C328BF1B1CA1E5EA0084B2E6 /* ViewController.m */,
+				C328BF1D1CA1E5EA0084B2E6 /* Main.storyboard */,
+				C328BF231CA1E5EA0084B2E6 /* Assets.xcassets */,
+				C328BF251CA1E5EA0084B2E6 /* LaunchScreen.storyboard */,
+				C328BF281CA1E5EA0084B2E6 /* Info.plist */,
+				C328BF201CA1E5EA0084B2E6 /* PrototypeKeyFeatureObjC.xcdatamodeld */,
+				C328BF141CA1E5EA0084B2E6 /* Supporting Files */,
+			);
+			path = PrototypeKeyFeatureObjC;
+			sourceTree = "<group>";
+		};
+		C328BF141CA1E5EA0084B2E6 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				C328BF151CA1E5EA0084B2E6 /* main.m */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C328BF101CA1E5EA0084B2E6 /* PrototypeKeyFeatureObjC */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C328BF2B1CA1E5EA0084B2E6 /* Build configuration list for PBXNativeTarget "PrototypeKeyFeatureObjC" */;
+			buildPhases = (
+				C328BF0D1CA1E5EA0084B2E6 /* Sources */,
+				C328BF0E1CA1E5EA0084B2E6 /* Frameworks */,
+				C328BF0F1CA1E5EA0084B2E6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PrototypeKeyFeatureObjC;
+			productName = PrototypeKeyFeatureObjC;
+			productReference = C328BF111CA1E5EA0084B2E6 /* PrototypeKeyFeatureObjC.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C328BF091CA1E5EA0084B2E6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0720;
+				ORGANIZATIONNAME = Vints;
+				TargetAttributes = {
+					C328BF101CA1E5EA0084B2E6 = {
+						CreatedOnToolsVersion = 7.2.1;
+						DevelopmentTeam = JRQPJYRMCJ;
+					};
+				};
+			};
+			buildConfigurationList = C328BF0C1CA1E5EA0084B2E6 /* Build configuration list for PBXProject "PrototypeKeyFeatureObjC" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C328BF081CA1E5EA0084B2E6;
+			productRefGroup = C328BF121CA1E5EA0084B2E6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C328BF101CA1E5EA0084B2E6 /* PrototypeKeyFeatureObjC */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C328BF0F1CA1E5EA0084B2E6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C328BF271CA1E5EA0084B2E6 /* LaunchScreen.storyboard in Resources */,
+				C328BF241CA1E5EA0084B2E6 /* Assets.xcassets in Resources */,
+				C328BF1F1CA1E5EA0084B2E6 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C328BF0D1CA1E5EA0084B2E6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C328BF1C1CA1E5EA0084B2E6 /* ViewController.m in Sources */,
+				C328BF221CA1E5EA0084B2E6 /* PrototypeKeyFeatureObjC.xcdatamodeld in Sources */,
+				C328BF191CA1E5EA0084B2E6 /* AppDelegate.m in Sources */,
+				C328BF161CA1E5EA0084B2E6 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		C328BF1D1CA1E5EA0084B2E6 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C328BF1E1CA1E5EA0084B2E6 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		C328BF251CA1E5EA0084B2E6 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C328BF261CA1E5EA0084B2E6 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C328BF291CA1E5EA0084B2E6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C328BF2A1CA1E5EA0084B2E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C328BF2C1CA1E5EA0084B2E6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				INFOPLIST_FILE = PrototypeKeyFeatureObjC/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.PrototypeKeyFeatureObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		C328BF2D1CA1E5EA0084B2E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				INFOPLIST_FILE = PrototypeKeyFeatureObjC/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = "com-snow-van.twitter.PrototypeKeyFeatureObjC";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C328BF0C1CA1E5EA0084B2E6 /* Build configuration list for PBXProject "PrototypeKeyFeatureObjC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C328BF291CA1E5EA0084B2E6 /* Debug */,
+				C328BF2A1CA1E5EA0084B2E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C328BF2B1CA1E5EA0084B2E6 /* Build configuration list for PBXNativeTarget "PrototypeKeyFeatureObjC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C328BF2C1CA1E5EA0084B2E6 /* Debug */,
+				C328BF2D1CA1E5EA0084B2E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		C328BF201CA1E5EA0084B2E6 /* PrototypeKeyFeatureObjC.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				C328BF211CA1E5EA0084B2E6 /* PrototypeKeyFeatureObjC.xcdatamodel */,
+			);
+			currentVersion = C328BF211CA1E5EA0084B2E6 /* PrototypeKeyFeatureObjC.xcdatamodel */;
+			path = PrototypeKeyFeatureObjC.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = C328BF091CA1E5EA0084B2E6 /* Project object */;
+}
